@@ -2,7 +2,7 @@
 
 export const profile = {
   name: 'Hyrex Chia JianFei',
-  role: 'Gameplay Programmer · Software Engineer (C++)',
+  role: 'Gameplay & Tools Programmer · Architecture · Unreal Engine 5 · C++',
   location: 'Malaysia',
   // Identity card (right panel). avatar = file in public/.
   card: {
@@ -23,24 +23,24 @@ export const shipped = [
 
 export const hook = {
   headline: "Hyrex's Lair",
-  intro: 'Leading <strong>Bloodwell</strong> at <a class="studio" href="https://www.tentenstudio.com/" target="_blank" rel="noopener noreferrer">Ten Ten Studio Malaysia</a>',
+  intro: 'Leading programming on <strong>Bloodwell</strong> at <a class="studio" href="https://www.tentenstudio.com/" target="_blank" rel="noopener noreferrer">Ten Ten Studio Malaysia</a>',
   tags: ['Lead', 'Gameplay', 'Tools', 'Systems', 'Multiplayer', 'C++'],
 };
 
-// Roles, Dota-style. gameModes = production scales and setups covered, shown as lobby-style chips.
+// Roles. gameModes = production scales and setups covered, shown as lobby-style chips.
 export const offers = [
-  { icon: 'sword', title: 'Semi-Carry', cn: '半核', desc: 'Farms context from the team, bridges the pieces, and pictures the end result before carrying as the core.' },
-  { icon: 'puzzle', title: 'Integrator', cn: '整合', desc: 'Implements features, discovers cross-system dependencies, plans the next move, and closes the intent loop.' },
-  { icon: 'hand-stars', title: 'Support', cn: '辅助', desc: 'Builds tools that speed up other disciplines and improve accessibility.' },
-  { icon: 'bomb', title: 'Nuker', cn: '爆发', desc: 'Questions whether a thing needs to exist or can be simplified, then corrects it or nukes it.' },
+  { icon: 'layers', title: 'Architecture', cn: '架构', desc: 'Defines gameplay system boundaries and data ownership. Builds the core flow frameworks: game loop, save/load and UI flow.' },
+  { icon: 'puzzle', title: 'Integration', cn: '整合', desc: 'Finds the blast radius of a change across systems, plans the next step and closes the intent loop.' },
+  { icon: 'wrench', title: 'Tooling', cn: '工具', desc: 'Builds editor tools and scripts that speed up other disciplines and reduce their cognitive load.' },
+  { icon: 'scissors', title: 'Simplification', cn: '精简', desc: 'Asks if a thing needs to exist. Simplifies it or removes it.' },
 ];
 export const gameModes = [['Indie', 'AA', 'AAA'], ['In-house', 'Co-dev']];
 
 // Flavor text as point form; limited inline markup is our own content.
 export const about = [
-  'Prefer <strong>deliver results</strong> over trivial labour.',
-  'Design resilient systems to survive design swings.',
-  'Make progress.',
+  'Ship features that the team can <strong>use</strong>.',
+  'Design systems that survive design changes.',
+  'Turn intent into working builds.',
 ];
 
 // Tracker jokes. Bug identities pop out of a spawning click (17% pseudo-random).
