@@ -4,13 +4,11 @@ export const profile = {
   name: 'Hyrex Chia JianFei',
   role: 'Gameplay Programmer · Software Engineer (C++)',
   location: 'Malaysia',
-  tagline: '',
   // Identity card (right panel). avatar = file in public/.
   card: {
     pill: 'Get In Touch',
     name: 'Hyrex Chia',
     nameCn: '谢 建飞',
-    tag: '',  // catchphrase #2, undecided; hidden while empty
     avatar: '/avatar.png',
   },
 };
@@ -38,25 +36,11 @@ export const offers = [
 ];
 export const gameModes = [['Indie', 'AA', 'AAA'], ['In-house', 'Co-dev']];
 
-// Passive "traits" (game buff style). Short CN term + effect badge.
-// Placeholder content, to be filled later.
-export const traits = [
-  { icon: 'database-sync', name: '占位 Title', effect: '占位 Text' },
-  { icon: 'bug-check', name: '占位 Title', effect: '占位 Text' },
-];
-
 // Flavor text as point form; limited inline markup is our own content.
 export const about = [
   'Prefer <strong>deliver results</strong> over trivial labour.',
   'Design resilient systems to survive design swings.',
   'Make progress.',
-];
-
-// Placeholder content, real services to be defined.
-export const skillBuckets = [
-  { title: '占位 Title', items: ['占位 Text', '占位 Text', '占位 Text'] },
-  { title: '占位 Title', items: ['占位 Text', '占位 Text', '占位 Text'] },
-  { title: '占位 Title', items: ['占位 Text', '占位 Text', '占位 Text'] },
 ];
 
 // Tracker jokes. Bug identities pop out of a spawning click (17% pseudo-random).
@@ -96,10 +80,7 @@ export const projectTypes = {
 // workbench (anvil) > wrench > scroll > game > learning > archaeology (skull).
 export const projects = [
   { name: 'uasset-workbench', lang: 'C++', type: 'tool', icon: 'anvil', blurb: 'Export UE5 assets into an LLM-readable structure, dashboard workbench.', href: 'https://github.com/hchia93/uasset-workbench' },
-  { name: 'gp-workbench', lang: 'Python', type: 'tool', icon: 'anvil', blurb: 'Guitar Pro 8 workbench: transcribe a stem to a draft .gp, annotate the score in place.', href: 'https://github.com/hchia93/gp-workbench' },
   { name: 'pack-pdf', lang: 'C++', type: 'tool', blurb: 'Assemble PDFs on a timeline: reorder, page ranges, pack. Offline, with a CLI.', href: 'https://github.com/hchia93/pack-pdf' },
-  { name: 'uasset-name-linter', lang: 'Python', type: 'tool', blurb: 'Scan UE projects for naming convention violations.', href: 'https://github.com/hchia93/uasset-name-linter' },
-  { name: 'ue-map-utils', lang: 'C++', type: 'tool', blurb: 'Editor plugin: mesh auditing and context export.', href: 'https://github.com/hchia93/ue-map-utils' },
   { name: 'simple-guitar-tuner', lang: 'JavaScript', type: 'tool', blurb: 'Browser chromatic guitar tuner. No ads, no install, PWA.', href: 'https://github.com/hchia93/simple-guitar-tuner' },
   { name: 'fetch-steam-gametime', lang: 'Python', type: 'tool', icon: 'scroll-unfurled', blurb: 'Pull hours spent on owned Steam games.', href: 'https://github.com/hchia93/fetch-steam-gametime' },
   { name: 'escape-from-wizard', lang: 'C#', type: 'game', blurb: 'Escape prototype, A* pathfinding, XNA to MonoGame.', href: 'https://github.com/hchia93/escape-from-wizard' },
