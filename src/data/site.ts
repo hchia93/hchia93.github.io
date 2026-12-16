@@ -65,7 +65,6 @@ export const cardThemes = [
 export const socials = [
   { kind: 'github', label: 'GitHub', href: 'https://github.com/hchia93' },
   { kind: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/hyrexchia/' },
-  { kind: 'mail', label: 'Email', href: 'mailto:10288953+hchia93@users.noreply.github.com' },
   { kind: 'discord', label: 'Discord', href: 'https://discord.com/users/426808650376413196' },
 ];
 
